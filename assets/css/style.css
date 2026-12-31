@@ -424,6 +424,10 @@ main {
   gap: 16px;
 }
 
+.contact-item--email { align-items: flex-start; }
+
+.contact-item--email .contact-title { text-box: trim-start cap alphabetic; }
+
 .contact-info {
   max-width: calc(100% - 46px);
   width: calc(100% - 46px);
